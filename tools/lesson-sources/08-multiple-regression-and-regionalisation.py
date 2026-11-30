@@ -130,4 +130,4 @@ print(f"Number above 4/n = {4/len(d):.4f}: {(cook > 4/len(d)).sum()}")
 # ## Exercises
 # 1. Regress **runoff ratio** on the same candidates with stepwise AIC. Are the chosen predictors the same as for BFI? Why might that be?
 # 2. Add an **interaction** `logAridity:Snow` to the model. Is it significant? What would it mean physically?
-# 3. Compare the cross-validated R² of the stepwise model with the Random Forest of the python-ML-WRE course (Lesson 8). What does the linear model offer that the forest does not?
+# 3. Compare the cross-validated R² of the stepwise model with the Random Forest of the Python-ML-for-WRE course (Lesson 8). What does the linear model offer that the forest does not?
